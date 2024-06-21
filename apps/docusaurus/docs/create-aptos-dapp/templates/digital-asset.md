@@ -95,7 +95,7 @@ Make sure all image files have the same file extension. If some images will have
 
 <!-- TODO: change ERC-1155 once finish rewriting the NFT standards page  -->
 
-We recommend the developers follow the [ERC-1155 off-chain data](https://eips.ethereum.org/EIPS/eip-1155) schema to format their JSON files. One thing to note, since the image field will be updated with the arweave link after this step, feel free to leave it empty.
+We recommend the developers follow the [ERC-1155 off-chain data](https://eips.ethereum.org/EIPS/eip-1155) schema to format their JSON files. One thing to note, since the image field will be updated with the Arweave link after this step, feel free to leave it empty.
 
 Example of `collection.json` file
 
@@ -141,7 +141,7 @@ Next, you want to fill out some collection details:
 - Public mint start date - which defines when the public mint starts
 - Public mint end date - which defines when the public mint ends (can leave it empty if there is no end date)
 - Limit mint per address - which defines the limit of how many NFTs an account can mint
-- (Optional) Royalty Percentage for each NFT - which defines the royalties for NFT marketplaces to read and respect when users trade nfts
+- (Optional) Royalty Percentage for each NFT - which defines the royalties for NFT marketplaces to read and respect when users trade NFTs
 - (Optional) Mint fee per NFT - which defines the mint fee cost per nft
 - (Optional) Mint for myself - which defines how many NFTs you would want to mint for yourself once the collection is created
 
